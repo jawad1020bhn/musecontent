@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 120,
+  "mode": "diagram",
+  "audio": "optional",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.4,
+      "amplitude": 0.6,
+      "role": "first step"
+    },
+    {
+      "time": 2.7,
+      "amplitude": 1,
+      "role": "takeaway"
+    },
+    {
+      "time": 4.5,
+      "amplitude": 0.3,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 120,
+      "intent": "Explain a mechanism as a sequence with a start and an end, so the viewer can see it, not only hear it",
+      "action": "The title sits on top; for each step an arrow draws from the previous node, the node lands in red with its number and label, its explanation appears in the lower band for its reading time, then it settles into ink; a loop closes back to the first node; the takeaway replaces the explanations",
+      "text": "3 GLOBAL FLASHPOINTS",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel",
+  "data": "data.json"
+}

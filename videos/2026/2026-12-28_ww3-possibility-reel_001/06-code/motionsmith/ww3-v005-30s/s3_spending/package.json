@@ -1,0 +1,11 @@
+{
+  "name": "s3-spending",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "npx --yes hyperframes@0.8.192 lint",
+    "check": "npx --yes hyperframes@0.8.192 check",
+    "preview": "npx --yes hyperframes@0.8.192 preview",
+    "render": "npx --yes hyperframes@0.8.192 render"
+  }
+}

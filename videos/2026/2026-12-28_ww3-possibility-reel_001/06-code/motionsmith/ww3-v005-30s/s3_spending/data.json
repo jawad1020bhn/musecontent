@@ -1,0 +1,14 @@
+{
+  "title": "Global Military Spending ($2,443B)",
+  "unit": "B",
+  "decimals": 0,
+  "source": "SIPRI (2024)",
+  "highlight": "USA",
+  "bars": [
+    { "label": "USA", "value": 916 },
+    { "label": "China", "value": 296 },
+    { "label": "Russia", "value": 109 },
+    { "label": "India", "value": 84 },
+    { "label": "Ukraine", "value": 65 }
+  ]
+}

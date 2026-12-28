@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 120,
+  "mode": "kinetic",
+  "audio": "optional",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0,
+      "amplitude": 0.3,
+      "role": "rule"
+    },
+    {
+      "time": 0.12,
+      "amplitude": 0.3,
+      "role": "eyebrow"
+    },
+    {
+      "time": 0.35,
+      "amplitude": 0.8,
+      "role": "title"
+    },
+    {
+      "time": 4.3,
+      "amplitude": 0.4,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 120,
+      "intent": "Open a chapter or a video with a calm, confident title",
+      "action": "The grid is drawing on frame 0; the rule draws across, the eyebrow types, the title's lines rise from their masks in a cascade and the subtitle settles; an accent marker hops along the rule and the cursor blinks while it holds; it all reverses faster to exit",
+      "text": "HOW CLOSE TO WW3?",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel"
+}
