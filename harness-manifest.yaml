@@ -1,0 +1,83 @@
+version: "3.0"
+updated: "2026-12-28"
+tools:
+  - id: motionsmith
+    phase: 1
+    source: https://github.com/manuvegax/motionsmith
+    pin: "831b461b2cd0c083a0c421d4a2b98f713857114d"
+    skills_dir: ".agents/skills/motionsmith"
+    role: "main-director"
+    fallback: "escalate"
+    required_for: [production]
+
+  - id: hyperframes
+    phase: 1
+    source: https://github.com/heygen-com/hyperframes
+    pin: "skills-lock"
+    skills_dir: ".agents/skills/hyperframes"
+    role: "host-assembly"
+    fallback: "motionsmith-direct-plus-ffmpeg"
+    required_for: [production]
+
+  - id: motionmaxxing
+    phase: 2
+    source: https://github.com/Tejashmakwana/motionmaxxing
+    pin: "skills-lock"
+    skills_dir: ".agents/skills/motionmaxxing"
+    role: "taste-critic-gates"
+    fallback: "escalate-to-human-with-proxy"
+    required_for: [production, critic]
+
+  - id: remotion-skills
+    phase: 3
+    source: https://github.com/remotion-dev/skills
+    pin: "skills-lock"
+    skills_dir: ".agents/skills/remotion-best-practices"
+    role: "captions-templates"
+    fallback: "hyperframes-caption-blocks"
+    required_for: [captions]
+
+  - id: openmotion
+    phase: 2
+    source: https://github.com/nexu-io/openmotion
+    pin: "skills-lock"
+    skills_dir: ".agents/skills/openmotion"
+    role: "teardown-spec"
+    fallback: "hyperframes-reverse-plus-steal"
+    required_for: [teardown]
+
+  - id: ffmpeg-skill
+    phase: 3
+    source: https://github.com/kajisho5/ffmpeg-skill
+    pin: "v5.5.2"
+    skills_dir: ".agents/skills/ffmpeg-skill"
+    role: "plumbing-probe-verify"
+    fallback: "raw-ffmpeg-kernel-wrapper"
+    required_for: [production, qa]
+
+  - id: auto-editor
+    phase: 3
+    source: https://github.com/WyattBlue/auto-editor
+    pin: "skills-lock"
+    skills_dir: ".agents/skills/auto-editor"
+    role: "silence-rough-cut"
+    fallback: "ffmpeg-skill-silence"
+    required_for: [editing]
+
+  - id: whisperx
+    phase: 3
+    source: https://github.com/m-bain/whisperX
+    pin: "isolated"
+    skills_dir: ""
+    role: "word-alignment"
+    fallback: "phrase-level-captions"
+    required_for: [provided-audio]
+
+  - id: playwright-mcp
+    phase: 3
+    source: https://github.com/microsoft/playwright-mcp
+    pin: "latest"
+    skills_dir: ""
+    role: "visual-qa-screenshots"
+    fallback: "engine-sample-frames"
+    required_for: [qa]
