@@ -1,9 +1,9 @@
 {
-  "title": "How Close Are We to WW3? (No Talking)",
-  "description": "A fast, silent kinetic-type breakdown of the key global conflict and deterrence signals. No talking, just data points.",
-  "hashtags": ["#geopolitics", "#ww3", "#worldnews", "#shorts", "#reels", "#notalking"],
-  "audio_mode": "silent_no_talking",
-  "duration_sec": 24,
+  "title": "How Close Are We to WW3? (30s Data Brief)",
+  "description": "A 30-second vertical visual brief with verified UCDP, SIPRI, and Bulletin of the Atomic Scientists data plus non-vocal tension score and transition SFX.",
+  "hashtags": ["#geopolitics", "#ww3", "#worldnews", "#shorts", "#reels", "#data"],
+  "audio_mode": "non_vocal_score_and_sfx",
+  "duration_sec": 30,
   "resolution": "1080x1920",
-  "fps": 30
+  "fps": 24
 }
