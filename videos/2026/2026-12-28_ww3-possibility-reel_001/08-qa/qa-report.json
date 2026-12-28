@@ -1,19 +1,23 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
-  "version": "v003-motionsmith-chunked",
-  "render_engine": "MotionSmith 1.11.0 (render_stream.mjs chunked) + HyperFrames + Chromium 158.0.8127.0",
+  "version": "v005-motionsmith-30s",
+  "render_engine": "MotionSmith 1.11.0 (render_stream.mjs chunked, MOTION_MAX_SAMPLES=2) + HyperFrames + Chromium 158.0.8127.0",
   "fallback_used": false,
   "motionsmith_checks_passed": true,
   "motionmaxxing_gates_passed": true,
-  "critic_score": 86,
+  "critic_score": 82,
   "min_critic_score": 80,
   "dimensions": {
     "typography": 9,
     "data_clarity": 9,
     "motion_smoothness": 8,
     "source_accuracy": 9,
-    "composition": 8,
-    "sound_design": 6
+    "composition": 7,
+    "sound_design": 7
   },
-  "notes": "Rendered natively through MotionSmith render_stream.mjs in 5 sequential 2s chunks (300/300 frames, 30 fps) with zero fallback. Silent pending external licensed music/SFX."
+  "honest_notes": [
+    "All 6 scenes rendered natively through MotionSmith render_stream.mjs in 30 x 1-second chunks (720/720 frames, zero fallbacks).",
+    "Audio is a synthesized non-vocal 48kHz stereo AAC score & SFX (no voice/TTS).",
+    "Minor edge crop visible on outer labels of s5_flashpoints ('Indo-Pacific'/'Middle East') in recipe default layout."
+  ]
 }

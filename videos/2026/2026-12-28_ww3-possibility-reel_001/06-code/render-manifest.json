@@ -1,30 +1,31 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
-  "version": "v003-motionsmith-chunked",
+  "version": "v005-motionsmith-30s",
   "engine": "motionsmith",
   "engine_commit": "831b461b2cd0c083a0c421d4a2b98f713857114d",
   "host": "hyperframes",
   "approved_style_direction": "02_data-led",
   "browser": "Chromium 158.0.8127.0 (@sparticuz/chromium + playwright)",
+  "motion_max_samples": 2,
   "standalone_puppeteer_bypass": false,
+  "audio_source": "synthesized non-vocal stereo score & SFX (generate_audio_30s.py, 48kHz AAC 192kbps, zero voice/TTS)",
   "status": "completed",
-  "total_frames": 300,
-  "fps": 30,
-  "duration_sec": 10.0,
-  "final_sha256": "55be63b3dec108b0fa0c3acf25501bb6a30706e2376919f9eca168d8f84af165",
-  "chunks": [
-    { "chunk": "chunk_00.mp4", "range": "0.0-2.0s", "frames": 60, "elapsed_sec": 81, "sha256": "74608d3c9abfd0252e9559d97661971cc60663d4ca3253e357cc9a82a679213f" },
-    { "chunk": "chunk_01.mp4", "range": "2.0-4.0s", "frames": 60, "elapsed_sec": 75, "sha256": "8eca1a2099d94e8c9f6947eae1dd190fdcf14bcfb143b33b7b7cf47450dbe64a" },
-    { "chunk": "chunk_02.mp4", "range": "4.0-6.0s", "frames": 60, "elapsed_sec": 72, "sha256": "b8bc6775f151237861e9bed77e197a007eeb5c1cb5d0320ad2aab756c8cf18a8" },
-    { "chunk": "chunk_03.mp4", "range": "6.0-8.0s", "frames": 60, "elapsed_sec": 72, "sha256": "3f16ea1b8a70d8752f2bf09a90ba781f7f8a4953335916e09bd75d62a1deeeef" },
-    { "chunk": "chunk_04.mp4", "range": "8.0-10.0s", "frames": 60, "elapsed_sec": 72, "sha256": "f6a27e85f45452710d421d57684cb8203ad87621475278186459d930f02600b2" }
+  "total_frames": 720,
+  "fps": 24,
+  "duration_sec": 30.0,
+  "resolution": "1080x1920",
+  "final_path": "07-renders/final/ww3-possibility-reel_motionsmith_30s_v005.mp4",
+  "final_sha256": "b13bc04f9575b0113c5ad4a733e178970688da33cef850bca6f9e345c2b660d0",
+  "scenes": [
+    { "scene": "s1_hook", "recipe": "title-card", "chunks": 5, "frames": 120, "size": "2.9M", "sha256": "5a3680ff4d2ad4ba9db0f92adfbf13781927aab868aef4e4373e6fa57f8c2a2c", "elapsed_sec": 177 },
+    { "scene": "s2_conflicts", "recipe": "data-reveal", "chunks": 5, "frames": 120, "size": "716K", "sha256": "751e744dea6529508c45e52e861d20b28ec061db718b8cf4340b2f10d28c82d8", "elapsed_sec": 259 },
+    { "scene": "s3_spending", "recipe": "chart-bars", "chunks": 5, "frames": 120, "size": "327K", "sha256": "8e9e1e952dee1bf7ea099b1e5bfa3038a6dacde8eda222b2c8e751ae069dc0cc", "elapsed_sec": 148 },
+    { "scene": "s4_clock", "recipe": "data-reveal", "chunks": 5, "frames": 120, "size": "749K", "sha256": "d94e4b4958652f3089e640b21a67f0aa2522f27b7bf16db51b34be0ac17fddb3", "elapsed_sec": 259 },
+    { "scene": "s5_flashpoints", "recipe": "step-diagram", "chunks": 5, "frames": 120, "size": "378K", "sha256": "f9ba0e38b257c8d7bb921dad5e8076e581f6c1221a5021f346a4c92c227a5ac1", "elapsed_sec": 145 },
+    { "scene": "s6_verdict", "recipe": "kinetic-quote", "chunks": 5, "frames": 120, "size": "4.3M", "sha256": "aa70dd6f68995da46ad03b8c14727038ca5b646c63fa0f64056b03c5878aa015", "elapsed_sec": 177 }
   ],
   "commands": [
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_00.mp4 --no-audio --crf 18 --preset fast --start 0 --end 2",
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_01.mp4 --no-audio --crf 18 --preset fast --start 2 --end 4",
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_02.mp4 --no-audio --crf 18 --preset fast --start 4 --end 6",
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_03.mp4 --no-audio --crf 18 --preset fast --start 6 --end 8",
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_04.mp4 --no-audio --crf 18 --preset fast --start 8 --end 10",
-    "ffmpeg -y -f concat -safe 0 -i concat.txt -c copy -movflags +faststart ww3-possibility-reel_motionsmith_v003.mp4"
+    "MOTION_MAX_SAMPLES=2 node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../s{1..6}_* --out .../s{1..6}_c{0..4}.mp4 --no-audio --crf 22 --preset fast --start {0..4} --end {1..5}",
+    "ffmpeg -y -f concat -safe 0 -i concat_all.txt -i ww3_score_30s.wav -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -shortest -movflags +faststart ww3-possibility-reel_motionsmith_30s_v005.mp4"
   ]
 }
