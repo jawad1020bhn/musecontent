@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-28_ww3-possibility-reel_001",
+  "version": "v003-motionsmith",
+  "engine": "motionsmith",
+  "engine_commit": "831b461b2cd0c083a0c421d4a2b98f713857114d",
+  "host": "hyperframes",
+  "approved_style_direction": "02_data-led",
+  "browser": "Chromium 158.0.8127.0 (@sparticuz/chromium + playwright)",
+  "standalone_puppeteer_bypass": false,
+  "status": "render-timeout-in-sandbox",
+  "commands": [
+    "bash scripts/bootstrap.sh",
+    "python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage pre-render",
+    "python3 -I .agents/skills/motionsmith/scripts/new_piece.py .../ww3-v003 --format reel --recipe chart-bars --fps 30 --duration 10 --mode diagram --audio optional --hyperframes",
+    "python3 -I .agents/skills/motionsmith/scripts/validate_plan.py .../ww3-v003/plan.json",
+    "python3 -I .agents/skills/motionsmith/scripts/brief.py check .../ww3-v003/brief.md",
+    "node .agents/skills/motionsmith/scripts/determinism_check.mjs --root .../ww3-v003",
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../ww3-possibility-reel_motionsmith_v003.mp4 (timed out at 180s)"
+  ],
+  "evidence": {
+    "pre_render_gate": "PASSED (EXIT_CODE=0)",
+    "motionsmith_validate_plan": "PASSED (errors: [])",
+    "motionsmith_brief_check": "PASSED (errors: [], warnings: [])",
+    "motionsmith_determinism_check": "PASSED (deterministic: true, webgl: true)"
+  }
+}
