@@ -1,7 +1,13 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
-  "director": "motionsmith-ffmpeg-fallback",
-  "stage": "render-complete",
+  "director": "motionsmith",
+  "stage": "blocked-pre-render",
+  "chromium_available": false,
+  "unapproved_fallback_blocked": true,
   "voice_generation": "disabled",
-  "browser_render": "skipped (Playwright CDN blocked in sandbox)"
+  "blockers": [
+    "Chromium/headless Chrome unavailable in sandbox (STOP per AGENTS.md hard rule)",
+    "Approved style frames missing in 04-design/style-frames/",
+    "Real licensed visual/audio assets missing in 05-assets/used/"
+  ]
 }

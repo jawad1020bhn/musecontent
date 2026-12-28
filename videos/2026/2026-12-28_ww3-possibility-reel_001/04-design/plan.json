@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-28_ww3-possibility-reel_001",
+  "version": "v002-redesign",
+  "director": "motionsmith",
+  "render_engine": "chromium-required",
+  "audio_mode": "no_talking_licensed_music_sfx",
+  "frame1_visual_hook": true,
+  "quotas": {
+    "max_text_coverage_pct": 30,
+    "min_visual_asset_pct": 70,
+    "require_distinct_consecutive_shot_types": true
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "shot_type": "map",
+      "duration_sec": 2.4,
+      "visual": "Dark tactical world map zooming slightly as crimson flashpoint nodes ignite sequentially from frame 1.",
+      "overlay_text": "HOW CLOSE TO WW3?",
+      "sfx": "sub-boom + radar-ping"
+    },
+    {
+      "id": 2,
+      "shot_type": "counter",
+      "duration_sec": 2.2,
+      "visual": "Animated counter ticking 0 → 59 layered over a glowing global conflict heatmap.",
+      "overlay_text": "59 ACTIVE CONFLICTS",
+      "sfx": "rapid-tick + lock-in"
+    },
+    {
+      "id": 3,
+      "shot_type": "bar-chart",
+      "duration_sec": 2.6,
+      "visual": "Vertical defense-spending bars growing rapidly with gridlines and dollar peak highlight.",
+      "overlay_text": "$2.4T DEFENSE SPEND",
+      "sfx": "whoosh + riser"
+    },
+    {
+      "id": 4,
+      "shot_type": "clock-gauge",
+      "duration_sec": 2.6,
+      "visual": "Close-up Doomsday Clock hands sweeping dramatically toward 90 seconds to midnight.",
+      "overlay_text": "90 SECONDS LEFT",
+      "sfx": "heavy-clock-tick"
+    },
+    {
+      "id": 5,
+      "shot_type": "footage",
+      "duration_sec": 2.8,
+      "visual": "Three flashpoint regions (Eastern Europe, Middle East, Indo-Pacific) lighting up in sequence over satellite map/footage.",
+      "overlay_text": "3 FLASHPOINTS",
+      "sfx": "triple-ping"
+    },
+    {
+      "id": 6,
+      "shot_type": "kinetic-title",
+      "duration_sec": 2.4,
+      "visual": "Rapid visual/audio escalation pulling back to full lit globe, ending on crisp deterrence verdict.",
+      "overlay_text": "DETERRENCE HOLDS. FOR NOW.",
+      "sfx": "bass-drop-cut"
+    }
+  ]
+}
