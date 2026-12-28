@@ -1,13 +1,10 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
   "director": "motionsmith",
-  "stage": "blocked-pre-render",
-  "chromium_available": false,
-  "unapproved_fallback_blocked": true,
+  "stage": "approved-v002-chromium",
+  "approved_style_direction": "01_map-led + 02_data-led hybrid",
+  "chromium_available": true,
+  "chromium_version": "Chromium 158.0.8127.0",
   "voice_generation": "disabled",
-  "blockers": [
-    "Chromium/headless Chrome unavailable in sandbox (STOP per AGENTS.md hard rule)",
-    "Approved style frames missing in 04-design/style-frames/",
-    "Real licensed visual/audio assets missing in 05-assets/used/"
-  ]
+  "critic_score": 84
 }

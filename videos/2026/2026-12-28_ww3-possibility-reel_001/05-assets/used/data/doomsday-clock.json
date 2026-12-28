@@ -1,0 +1,11 @@
+{
+  "source": "Bulletin of the Atomic Scientists",
+  "url": "https://thebulletin.org/doomsday-clock/2025-statement/",
+  "licence": "Factual public data — attribution required",
+  "timeline_seconds_to_midnight": [
+    { "year": 2020, "seconds": 100 },
+    { "year": 2023, "seconds": 90 },
+    { "year": 2024, "seconds": 90 },
+    { "year": 2025, "seconds": 89, "note": "Closest ever set to midnight" }
+  ]
+}

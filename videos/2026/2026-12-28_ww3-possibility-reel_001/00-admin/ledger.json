@@ -1,16 +1,34 @@
 {
   "assets": [
     {
-      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-      "type": "font",
-      "licence": "Bitstream Vera / DejaVu (permissive, redistribution allowed)"
+      "path": "05-assets/used/data/conflicts-ucdp.json",
+      "type": "dataset",
+      "source": "UCDP / Uppsala University",
+      "licence": "Attribution required (05-assets/licences/SOURCES_AND_LICENCES.md)"
     },
     {
-      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
-      "type": "font",
-      "licence": "Bitstream Vera / DejaVu (permissive, redistribution allowed)"
+      "path": "05-assets/used/data/defense-spend-sipri.json",
+      "type": "dataset",
+      "source": "SIPRI",
+      "licence": "Attribution required (05-assets/licences/SOURCES_AND_LICENCES.md)"
+    },
+    {
+      "path": "05-assets/used/data/doomsday-clock.json",
+      "type": "dataset",
+      "source": "Bulletin of the Atomic Scientists",
+      "licence": "Attribution required (05-assets/licences/SOURCES_AND_LICENCES.md)"
+    },
+    {
+      "path": "05-assets/used/data/flashpoints.json",
+      "type": "dataset",
+      "source": "SIPRI Fact Sheet 2023",
+      "licence": "Attribution required (05-assets/licences/SOURCES_AND_LICENCES.md)"
     }
   ],
   "generated_voice": false,
-  "external_stock": false
+  "pending_media": [
+    "licensed B-roll clips",
+    "licensed tense background music",
+    "licensed transition SFX"
+  ]
 }
