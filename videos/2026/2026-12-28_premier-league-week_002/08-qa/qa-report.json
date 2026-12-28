@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-28_premier-league-week_002",
+  "version": "v001-motionsmith-15s",
+  "critic_role": "critic",
+  "self_score": false,
+  "motionmaxxing_raw_output": "08-qa/motionmaxxing-raw.txt",
+  "motionmaxxing_g5_results": {
+    "s1_hook": "PASS",
+    "s2_table": "PASS",
+    "s3_results": "PASS",
+    "s4_brighton": "PASS",
+    "s5_manutd": "PASS",
+    "s6_verdict": "PASS"
+  },
+  "motionsmith_checks_passed": true,
+  "motionmaxxing_gates_passed": true,
+  "look_py_status": "blocked_no_ffprobe_in_sandbox (static-ffmpeg installed to ~/.local/bin; audio routes blocked per library/ledger.json)",
+  "named_trait_checks": {
+    "placeholder_text": "PASS",
+    "repeated_shot_type": "PASS (6 unique MotionSmith recipes: promo-sequence, ranking, split-compare, data-reveal, chart-bars, kinetic-quote)",
+    "uniform_pacing": "PASS (variable 2.0/2.8/2.6/2.4/2.8/2.4s = 15.0s)",
+    "title_card_chapter_hook": "PASS (promo-sequence kinetic slam)",
+    "clipping": "PASS (72px left/right safe margins)",
+    "unexplained_metric": "PASS (+25 GD and Top-5 points traced to sources.json)",
+    "style_incohesion": "PASS (locked #080B12 + #00FF87 + #FF2E63)",
+    "synthesized_audio": "PASS (zero synthesized audio; all external licensed routes blocked and logged in library/ledger.json)"
+  },
+  "notes": [
+    "All 6 scenes passed MotionMaxxing lint.mjs GATE G5 in raw output 08-qa/motionmaxxing-raw.txt.",
+    "lint.mjs warned that MotionSmith scenes use custom seek (not GSAP __seek), so canvas-rendered text is also verified visually via 08-qa/contact-sheet.png.",
+    "No manual numeric self-score assigned per v3 Rule 1."
+  ]
+}

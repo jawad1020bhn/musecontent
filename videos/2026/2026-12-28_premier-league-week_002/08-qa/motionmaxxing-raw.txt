@@ -1,0 +1,121 @@
+=== MotionMaxxing lint.mjs (G5) — raw unedited output ===
+--- s1_hook ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s1_hook/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
+--- s2_table ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s2_table/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
+--- s3_results ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s3_results/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
+--- s4_brighton ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s4_brighton/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
+--- s5_manutd ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s5_manutd/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
+--- s6_verdict ---
+warn: no seek mechanism found (__seek / __timelines / gsap): the page is read as a static frame
+warn: duration unknown (set window.__duration or pass --duration); assuming 10 s
+lint.mjs /home/user/musecontent/videos/2026/2026-12-28_premier-league-week_002/06-code/motionsmith/pl-mw17-15s/s6_verdict/index.html  1920x1080  duration 10s  15 samples (0.33, 1, 1.67, 2.33, 3, 3.67, 4.33, 5, ...)
+C1 corner/edge micro-label....................... PASS
+C2 tracked uppercase label....................... PASS
+C3 chapter / counter index....................... PASS
+C4 production metadata (BPM/FPS/timecode/version) PASS
+C5 mono micro-label.............................. PASS
+C6 header/footer bar or row...................... PASS
+C7 kicker above headline......................... PASS
+D1 deck layout (left-anchored headline block).... PASS
+P1 progress bar.................................. PASS
+T1 letter-typed headline......................... PASS
+V1 greeting header............................... PASS
+V2 label . value line............................ PASS
+V3 status dot beside text........................ PASS
+V4 zinc-grey text................................ PASS
+V5 vibe-coded UI card (cluster).................. PASS
+GATE G5: PASS   (a lead, not a verdict: text inside images/canvas is not seen)
