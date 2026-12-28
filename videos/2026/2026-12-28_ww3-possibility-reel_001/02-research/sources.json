@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-28_ww3-possibility-reel_001",
+  "verified": false,
+  "note": "All numeric claims must be verified against primary sources before rendering. Unverified claims block pre-render gate.",
+  "claims": [
+    { "claim": "59 active conflicts", "status": "needs_source_verification", "source_url": null },
+    { "claim": "$2.4 trillion global defense spend", "status": "needs_source_verification", "source_url": null },
+    { "claim": "90 seconds to midnight (Doomsday Clock)", "status": "needs_source_verification", "source_url": null },
+    { "claim": "3 flashpoints", "status": "editorial_framing_needs_note", "source_url": null }
+  ]
+}

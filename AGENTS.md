@@ -1,102 +1,72 @@
 # AGENTS.md — Shorts Video Harness
 
-This repository is configured with the **Shorts Video Harness** for producing vertical short-form videos (YouTube Shorts, Reels, TikTok) using a structured, schema-validated, QA-gated pipeline.
+This repository is configured with the **Shorts Video Harness** for producing vertical short-form videos (YouTube Shorts, Reels, TikTok) using a **mechanically gated**, schema-validated, QA-rejected pipeline.
 
-## Absolute Rules
+## Hard Rules (Non-Negotiable)
 
-1. **No voice / TTS generation.** Never generate synthetic voice or synthesized soundtracks. Disable all bundled voice paths (e.g., ElevenLabs in MotionMaxxing or any other skill). Use only human-provided audio placed in `inputs/provided-audio/`.
-2. **One director per run.** Choose a single directing skill/engine per video and record it in `videos/<year>/<id>/00-admin/project.json` and `videos/index.json`.
-3. **No unapproved external actions.** Never publish, spend money/credits, delete outside the repo folder, extract cookies, or send data to third parties without explicit user approval.
-4. **Secrets in environment variables only.** Never commit `.env`, API keys, or tokens. Use `.env.example` as the template.
-5. **Personal taste profiles are private.** Never commit anything in `profiles/personal/`.
-6. **Headless browser limitation.** Playwright CDN is blocked in this sandbox; log and skip Chromium/browser-dependent smoke tests rather than failing the pipeline.
+1. **Chromium Hard Rule — STOP, Never Substitute.** If Chromium / headless Chrome is unavailable, **production MUST STOP immediately and the user MUST be notified**. It is **strictly forbidden** to invent an unapproved fallback rendering engine (such as PIL / Pillow, Matplotlib, or ad-hoc draw scripts). Only a pre-approved alternative explicitly authorized by the user may be used.
+2. **Mandatory Pre-Render Gates.** No final render is permitted unless ALL of the following exist and pass `scripts/check_gates.py`:
+   - `04-design/brief.md` (MotionSmith / director brief)
+   - `04-design/plan.json` (scene-by-scene shot plan with timing, shot types, and measurable quotas)
+   - `04-design/storyboard.md` (or `storyboard.json`)
+   - Approved style frames in `04-design/style-frames/`
+   - Real, licensed visual/audio assets in `05-assets/used/` matched 1:1 in `00-admin/ledger.json`
+3. **Measurable Visual Quotas.** Every video plan (`04-design/plan.json`) must enforce quantitative quotas:
+   - **Shot-type diversity:** Each scene uses a distinct visual shot type (`map`, `counter`, `bar-chart`, `clock-gauge`, `footage`, `kinetic-title`) — no two consecutive scenes may share the same `shot_type`.
+   - **Max text coverage:** Keep on-screen text under `max_text_coverage_pct` (default `35%`).
+   - **Min visual asset coverage:** Keep non-text visual assets (maps, charts, footage, animated gauges) at or above `min_visual_asset_pct` (default `65%`).
+   - **Visual hook in frame 1:** Frame 1 must show active visual motion/subject, never a static title card.
+   - **Variable pacing:** Target `1.5–3.0s` per scene unless explicitly overridden in `plan.json`.
+4. **Rejection-Threshold Critic Gate.** No video may be copied to `outputs/` unless `08-qa/qa-report.json` exists, passes all hard gates (including MotionMaxxing / visual-reference checks), and meets `critic_score >= 75` (out of 100). Any failure automatically rejects promotion to `outputs/`.
+5. **No Voice / TTS Generation.** Never generate synthetic voice or synthesized soundtracks. Disable all bundled voice paths (e.g., ElevenLabs in MotionMaxxing or any other skill). Use only human-provided audio in `inputs/provided-audio/` or properly licensed music/SFX in `library/`.
+6. **One Director Per Run.** Choose a single directing skill/engine per video and record it in `00-admin/project.json` and `videos/index.json`.
+7. **No Unapproved External Actions.** Never publish, spend money/credits, delete outside the repo folder, extract cookies, or send data to third parties without explicit user approval.
+8. **Secrets & Privacy.** Secrets in environment variables only (`.env` gitignored). `profiles/personal/` is private and never committed.
 
-## Directory Layout
+## Mandatory Directory Layout
+
+Every video folder under `videos/YYYY/YYYY-MM-DD_short-slug_NNN/` MUST contain all of these stage folders (research, design, and assets are **never optional**):
 
 ```text
-inputs/                     # staging area — drop new material here
-  reference-videos/         # videos to study / replicate
-  provided-audio/           # ready audio files from the user
-  footage/                  # own clips, talking-head, screen recordings
-  images/                   # photos, screenshots, logos
-  briefs/                   # text briefs, ideas, links to process
-
-videos/                     # one folder per video, self-contained
-  index.json                # registry of every video
-  YYYY/
-    YYYY-MM-DD_short-slug_NNN/
-      00-admin/             # project.json, state.json, README.md, ledger.json, costs.json
-      01-inputs/            # copies: reference/, audio/, footage/, images/, brief/
-      02-research/          # teardown.json, transcript, frames/, contact-sheets/, notes.md
-      03-script/            # hooks.json, script versions, captions source text
-      04-design/            # MotionSmith brief.md, plan.json, storyboard, style frames
-      05-assets/            # used/{broll,images,music,sfx,fonts}/, generated/, licences/
-      06-code/              # motionsmith/, hyperframes/, remotion/, scripts/
-      07-renders/           # drafts/, previews/, frames/, final/
-      08-qa/                # gate results, measurement reports, contact sheets, critic scores
-      09-publish/           # final.mp4, cover, metadata.json, captions.srt, checklist.md
-
-outputs/                    # approved publish packages ONLY
-  <video-folder-name>/
-    final.mp4  cover.jpg  metadata.json  captions.srt
-
-library/                    # shared, reusable across videos
-  brand/  broll-own/  stock/  music/  sfx/  fonts/  templates/  presets/
-
-knowledge/                  # channel.md, style-bible.md, banned.md, lessons.md, moves-library/, exemplars/
-profiles/personal/          # taste profiles — NEVER committed
-agents/  skills/  prompts/  schemas/  scripts/
-vendor/                     # read-only third-party catalogues
-evals/{briefs,results}/
-archive/                    # finished/abandoned video folders, zipped
-temp/                       # cache and scratch — safe to delete anytime
+00-admin/       # project.json, state.json, README.md, ledger.json, costs.json
+01-inputs/      # copies: reference/, audio/, footage/, images/, brief/
+02-research/    # teardown.json, transcript, frames/, contact-sheets/, notes.md
+03-script/      # hooks.json, script versions, captions source text
+04-design/      # brief.md, plan.json, storyboard.md, style-frames/
+05-assets/      # used/{broll,images,music,sfx,fonts}/, generated/, licences/
+06-code/        # motionsmith/, hyperframes/, remotion/, scripts/
+07-renders/     # drafts/, previews/, frames/, final/
+08-qa/          # qa-report.json, gate results, contact sheets, critic scores
+09-publish/     # final.mp4, cover.jpg, metadata.json, captions.srt, checklist.md
 ```
 
-## Naming Rules
+Top-level folders:
 
-- **Video folder:** `YYYY-MM-DD_short-slug_NNN` (date started, 3–5 word slug, sequential number). Example: `2026-12-28_blueprint-explainer_001`.
-- **Files inside:** `slug_stage_v001.ext` — lowercase, hyphens, no spaces, version always three digits. Example: `blueprint-explainer_draft_v003.mp4`, `blueprint-explainer_script_v002.json`.
-- **Never overwrite a version.** New attempt = new version number. The approved version is named in `00-admin/project.json`.
+- `inputs/` — staging area (`reference-videos/`, `provided-audio/`, `footage/`, `images/`, `briefs/`)
+- `videos/` — `index.json` registry + `YYYY/<video-id>/`
+- `outputs/` — approved publish packages ONLY (complete bundle: `final.mp4`, `cover.jpg`, `metadata.json`, `captions.srt`)
+- `library/` — shared reusable assets (`brand/`, `broll-own/`, `stock/`, `music/`, `sfx/`, `fonts/`, `templates/`, `presets/`)
+- `knowledge/` — `channel.md`, `style-bible.md`, `banned.md`, `lessons.md`, `moves-library/`, `exemplars/`
+- `profiles/personal/` — private taste profiles (gitignored)
+- `agents/`, `skills/`, `prompts/`, `schemas/`, `scripts/`
+- `vendor/` — read-only third-party catalogues
+- `evals/{briefs,results}/`, `archive/`, `temp/`
 
-## Lifecycle Rules
+## Mechanical Gate Enforcement
 
-1. New material lands in `inputs/`. When work starts, it is copied into the video's `01-inputs/` — originals in `inputs/` are never edited, and the video folder stays reproducible even if `inputs/` is cleaned.
-2. Status lives in `00-admin/project.json`: `inbox` → `active` → `review` → `approved` → `published` → `archived`. The folder never moves during production; only the status changes.
-3. `05-assets/used/` contains only assets that appear in the final video, each with a `ledger.json` entry and licence evidence in `05-assets/licences/`. Unused candidates stay in `library/` or get deleted.
-4. `06-code/` holds the exact code that rendered this video, with lockfiles.
-5. `07-renders/drafts/` and `previews/` are disposable after approval; `07-renders/final/` keeps the approved master. Draft-first rule applies: sample frames and contact sheets in `08-qa/` before any full render.
-6. On approval, copy `09-publish/` contents to `outputs/<video-folder-name>/`. `outputs/` is the only place finished, publish-ready packages live.
-7. After publishing, record platform, URL, and date in `project.json`, then zip the video folder into `archive/` (keep `09-publish/` and `00-admin/` unzipped for reference if disk allows).
-8. `temp/` is the only scratch space. Anything needed later must be moved into the video folder before the run ends.
+Run before any final render or promotion to `outputs/`:
 
-## Registry — `videos/index.json`
-
-One entry per video, updated at every status change:
-
-```json
-{
-  "id": "2026-12-28_blueprint-explainer_001",
-  "title": "",
-  "status": "active",
-  "director": "motionsmith",
-  "workflow": "replicate",
-  "created": "2026-12-28",
-  "approved_version": null,
-  "published": []
-}
+```bash
+python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage pre-render
+python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage publish
 ```
 
-## Version Control Rules
+Non-zero exit code = **HARD STOP**. Fix the missing gate instead of bypassing it.
 
-- **Commit:** `AGENTS.md`, `agents/`, `skills/`, `prompts/`, `schemas/`, `scripts/`, `knowledge/`, and each video's `00-admin/`, `03-script/`, `04-design/`, `06-code/`.
-- **Never commit:** secrets, `profiles/personal/`, `temp/`, draft renders, caches, vendored prompt material.
-- **Large media** (inputs, finals) stays out of git or in large-file storage; the folder structure, not git, is the archive.
+## Naming & Lifecycle Rules
 
-## Completion Checklist (per video)
-
-- [ ] `01-inputs/` holds copies of everything the video started from
-- [ ] `05-assets/used/` + ledger match the final video exactly
-- [ ] `06-code/` reproduces the final render
-- [ ] `08-qa/` holds gate results and measurement reports for the approved version
-- [ ] `09-publish/` copied to `outputs/`, status updated in `project.json` and `videos/index.json`
-- [ ] No loose files in the workspace root, `inputs/` cleaned of processed material
+- **Video folder:** `YYYY-MM-DD_short-slug_NNN` (lowercase, hyphens, 3-digit sequence).
+- **Files inside:** `slug_stage_v001.ext` — never overwrite a version.
+- **Status flow:** `inbox` → `active` → `review` → `approved` → `published` → `archived` (in `00-admin/project.json` and `videos/index.json`).
+- **Draft-first:** Never skip `02-research/` or `04-design/` to jump straight from text to final render.
+- **Version control:** Commit `AGENTS.md`, `README.md`, `agents/`, `skills/`, `prompts/`, `schemas/`, `scripts/`, `knowledge/`, and each video's `00-admin/`, `03-script/`, `04-design/`, `06-code/`. Never commit secrets, `profiles/personal/`, `temp/`, draft renders, or caches.
