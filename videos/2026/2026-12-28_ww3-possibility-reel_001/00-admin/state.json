@@ -1,0 +1,7 @@
+{
+  "id": "2026-12-28_ww3-possibility-reel_001",
+  "director": "motionsmith-ffmpeg-fallback",
+  "stage": "render-complete",
+  "voice_generation": "disabled",
+  "browser_render": "skipped (Playwright CDN blocked in sandbox)"
+}

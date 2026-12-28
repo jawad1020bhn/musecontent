@@ -1,0 +1,16 @@
+{
+  "assets": [
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "type": "font",
+      "licence": "Bitstream Vera / DejaVu (permissive, redistribution allowed)"
+    },
+    {
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+      "type": "font",
+      "licence": "Bitstream Vera / DejaVu (permissive, redistribution allowed)"
+    }
+  ],
+  "generated_voice": false,
+  "external_stock": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-28_ww3-possibility-reel_001",
+  "version": "v001",
+  "duration_sec": 24,
+  "audio_mode": "silent_no_talking",
+  "scenes": [
+    { "id": 1, "start": 0.0, "end": 4.0, "tag": "GLOBAL ALERT", "headline": "HOW CLOSE\nARE WE TO\nWW3?", "sub": "No talking. Just the numbers." },
+    { "id": 2, "start": 4.0, "end": 8.0, "tag": "SIGNAL 01", "headline": "59 ACTIVE\nCONFLICTS", "sub": "Highest level since 1946." },
+    { "id": 3, "start": 8.0, "end": 12.0, "tag": "SIGNAL 02", "headline": "$2.4 TRILLION\nDEFENSE SPEND", "sub": "Record global military budgets." },
+    { "id": 4, "start": 12.0, "end": 16.0, "tag": "SIGNAL 03", "headline": "90 SECONDS\nTO MIDNIGHT", "sub": "Doomsday Clock: closest ever." },
+    { "id": 5, "start": 16.0, "end": 20.0, "tag": "SIGNAL 04", "headline": "3 FLASHPOINTS\nON EDGE", "sub": "Eastern Europe • Middle East • Indo-Pacific" },
+    { "id": 6, "start": 20.0, "end": 24.0, "tag": "THE VERDICT", "headline": "DETERRENCE\nIS HOLDING.\nFOR NOW.", "sub": "What happens next? Comment below." }
+  ]
+}
