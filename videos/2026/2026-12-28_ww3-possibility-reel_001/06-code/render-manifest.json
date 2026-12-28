@@ -1,26 +1,30 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
-  "version": "v003-motionsmith",
+  "version": "v003-motionsmith-chunked",
   "engine": "motionsmith",
   "engine_commit": "831b461b2cd0c083a0c421d4a2b98f713857114d",
   "host": "hyperframes",
   "approved_style_direction": "02_data-led",
   "browser": "Chromium 158.0.8127.0 (@sparticuz/chromium + playwright)",
   "standalone_puppeteer_bypass": false,
-  "status": "render-timeout-in-sandbox",
-  "commands": [
-    "bash scripts/bootstrap.sh",
-    "python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage pre-render",
-    "python3 -I .agents/skills/motionsmith/scripts/new_piece.py .../ww3-v003 --format reel --recipe chart-bars --fps 30 --duration 10 --mode diagram --audio optional --hyperframes",
-    "python3 -I .agents/skills/motionsmith/scripts/validate_plan.py .../ww3-v003/plan.json",
-    "python3 -I .agents/skills/motionsmith/scripts/brief.py check .../ww3-v003/brief.md",
-    "node .agents/skills/motionsmith/scripts/determinism_check.mjs --root .../ww3-v003",
-    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../ww3-possibility-reel_motionsmith_v003.mp4 (timed out at 180s)"
+  "status": "completed",
+  "total_frames": 300,
+  "fps": 30,
+  "duration_sec": 10.0,
+  "final_sha256": "55be63b3dec108b0fa0c3acf25501bb6a30706e2376919f9eca168d8f84af165",
+  "chunks": [
+    { "chunk": "chunk_00.mp4", "range": "0.0-2.0s", "frames": 60, "elapsed_sec": 81, "sha256": "74608d3c9abfd0252e9559d97661971cc60663d4ca3253e357cc9a82a679213f" },
+    { "chunk": "chunk_01.mp4", "range": "2.0-4.0s", "frames": 60, "elapsed_sec": 75, "sha256": "8eca1a2099d94e8c9f6947eae1dd190fdcf14bcfb143b33b7b7cf47450dbe64a" },
+    { "chunk": "chunk_02.mp4", "range": "4.0-6.0s", "frames": 60, "elapsed_sec": 72, "sha256": "b8bc6775f151237861e9bed77e197a007eeb5c1cb5d0320ad2aab756c8cf18a8" },
+    { "chunk": "chunk_03.mp4", "range": "6.0-8.0s", "frames": 60, "elapsed_sec": 72, "sha256": "3f16ea1b8a70d8752f2bf09a90ba781f7f8a4953335916e09bd75d62a1deeeef" },
+    { "chunk": "chunk_04.mp4", "range": "8.0-10.0s", "frames": 60, "elapsed_sec": 72, "sha256": "f6a27e85f45452710d421d57684cb8203ad87621475278186459d930f02600b2" }
   ],
-  "evidence": {
-    "pre_render_gate": "PASSED (EXIT_CODE=0)",
-    "motionsmith_validate_plan": "PASSED (errors: [])",
-    "motionsmith_brief_check": "PASSED (errors: [], warnings: [])",
-    "motionsmith_determinism_check": "PASSED (deterministic: true, webgl: true)"
-  }
+  "commands": [
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_00.mp4 --no-audio --crf 18 --preset fast --start 0 --end 2",
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_01.mp4 --no-audio --crf 18 --preset fast --start 2 --end 4",
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_02.mp4 --no-audio --crf 18 --preset fast --start 4 --end 6",
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_03.mp4 --no-audio --crf 18 --preset fast --start 6 --end 8",
+    "node .agents/skills/motionsmith/scripts/render_stream.mjs --root .../ww3-v003 --out .../chunk_04.mp4 --no-audio --crf 18 --preset fast --start 8 --end 10",
+    "ffmpeg -y -f concat -safe 0 -i concat.txt -c copy -movflags +faststart ww3-possibility-reel_motionsmith_v003.mp4"
+  ]
 }
