@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 144,
+  "mode": "glow",
+  "audio": "forbidden",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.06,
+      "amplitude": 0.5,
+      "role": "first word"
+    },
+    {
+      "time": 2.6,
+      "amplitude": 1,
+      "role": "keyword lands"
+    },
+    {
+      "time": 5.38,
+      "amplitude": 0.4,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 144,
+      "intent": "Make one sentence land, with the keyword as the payoff",
+      "action": "Words cascade in letter by letter, cycling faces at 12 fps before they settle; a short vacuum; the keyword lands on its own line, about twice the size, in the accent, with a print kick and outline echoes; a giant outline marquee slides behind; lines leave one by one",
+      "text": "PL MW17 Verdict",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel"
+}

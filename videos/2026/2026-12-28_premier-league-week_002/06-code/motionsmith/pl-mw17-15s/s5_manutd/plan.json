@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 144,
+  "mode": "glow",
+  "audio": "forbidden",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.35,
+      "amplitude": 0.5,
+      "role": "first bar"
+    },
+    {
+      "time": 2.7,
+      "amplitude": 1,
+      "role": "highlight"
+    },
+    {
+      "time": 5.5,
+      "amplitude": 0.3,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 144,
+      "intent": "Make one comparison land honestly: the highlighted value against the rest",
+      "action": "Bars grow from a zero baseline in a cascade while their values count up; the highlighted bar lands last in red with a punch, the others step back; a sheen crosses it and the grid drifts while it holds; the source sits at the bottom",
+      "text": "PL MW17 Points Bars",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel",
+  "data": "data.json"
+}

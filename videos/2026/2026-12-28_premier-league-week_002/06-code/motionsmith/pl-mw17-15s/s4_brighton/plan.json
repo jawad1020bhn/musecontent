@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 144,
+  "mode": "glow",
+  "audio": "forbidden",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.3,
+      "amplitude": 0.4,
+      "role": "count starts"
+    },
+    {
+      "time": 1.9,
+      "amplitude": 1,
+      "role": "value lands"
+    },
+    {
+      "time": 5.55,
+      "amplitude": 0.3,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 144,
+      "intent": "Make one number land and be believed, with its source on screen",
+      "action": "The gauge is drawing on frame 0; the number rolls up on odometer wheels while the arc fills and lights its ticks; it lands on its hit with a punch and a flash ring; a glint, a scan ring, shimmering ticks and a camera breath keep the hold alive; label and source sit below",
+      "text": "PL MW17 Brighton GD",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel"
+}

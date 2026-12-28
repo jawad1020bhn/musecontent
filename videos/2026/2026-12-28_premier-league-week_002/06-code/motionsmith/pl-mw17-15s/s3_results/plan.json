@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 144,
+  "mode": "glow",
+  "audio": "forbidden",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.6,
+      "amplitude": 1,
+      "role": "whip"
+    },
+    {
+      "time": 1.5,
+      "amplitude": 0.8,
+      "role": "settle"
+    },
+    {
+      "time": 1.75,
+      "amplitude": 0.4,
+      "role": "labels"
+    },
+    {
+      "time": 5.4,
+      "amplitude": 0.6,
+      "role": "exit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 144,
+      "intent": "Show a change by letting the viewer see both states at once",
+      "action": "BEFORE strokes boil on slate; a divider whips across with heavy blur to reveal AFTER (a calm grid with one accent point), springs back to the middle and settles; labels pop in; a wave, a light beam and a pulse keep the hold alive; AFTER takes the frame to end",
+      "text": "PL MW17 Results",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel"
+}
