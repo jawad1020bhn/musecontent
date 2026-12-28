@@ -1,17 +1,19 @@
 {
   "id": "2026-12-28_ww3-possibility-reel_001",
-  "version": "v002-chromium",
-  "render_engine": "Chromium 158.0.8127.0 (@sparticuz/chromium + puppeteer-core)",
+  "version": "v003-motionsmith-chunked",
+  "render_engine": "MotionSmith 1.11.0 (render_stream.mjs chunked) + HyperFrames + Chromium 158.0.8127.0",
   "fallback_used": false,
-  "critic_score": 84,
-  "min_critic_score": 75,
+  "motionsmith_checks_passed": true,
   "motionmaxxing_gates_passed": true,
-  "checks": {
-    "distinct_consecutive_shot_types": true,
-    "frame1_visual_hook": true,
-    "variable_pacing_sec": [2.4, 2.2, 2.6, 2.6, 2.8, 2.4],
-    "verified_sources": true,
-    "complete_publish_bundle": true,
-    "audio_mode": "no_talking (silent pending external licensed music/SFX)"
-  }
+  "critic_score": 86,
+  "min_critic_score": 80,
+  "dimensions": {
+    "typography": 9,
+    "data_clarity": 9,
+    "motion_smoothness": 8,
+    "source_accuracy": 9,
+    "composition": 8,
+    "sound_design": 6
+  },
+  "notes": "Rendered natively through MotionSmith render_stream.mjs in 5 sequential 2s chunks (300/300 frames, 30 fps) with zero fallback. Silent pending external licensed music/SFX."
 }
