@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-28_premier-league-week_002",
+  "title": "Premier League Matchweek 17 — Boxing Day Shake-Up",
+  "workflow": "E",
+  "director": "motionsmith",
+  "engine": "motionsmith",
+  "status": "active",
+  "silent_requested_by_user": true,
+  "audio_note": "User requested no music, free/given SFX only. No licensed SFX files found in library/sfx/ or inputs/provided-audio/ and no external SFX CDN reachable in sandbox; no synthesized audio generated per v3 AGENTS.md.",
+  "budget_cap": 0,
+  "approvals": {
+    "teardown": null,
+    "script": { "approver": "user", "at": "2026-12-28T23:00:00Z", "choice": "verified-mw17-sources", "note": "Premier League Matchweek 17 Boxing Day Dec 26-27 2026" },
+    "style_direction": { "approver": "user", "at": "2026-12-28T23:00:00Z", "choice": "approve_dark_broadcast", "note": "Dark midnight #080B12 + neon green #00FF87 + crimson #FF2E63, 15.0s variable pacing" },
+    "storyboard": { "approver": "user", "at": "2026-12-28T23:00:00Z", "choice": "6-unique-shots-15s", "note": "Approved via ask_user" },
+    "draft": null,
+    "publish": null
+  },
+  "approved_version": null,
+  "published": []
+}

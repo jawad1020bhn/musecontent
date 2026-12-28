@@ -1,0 +1,34 @@
+{
+  "mode": "dark",
+  "palette": {
+    "bg": "#080B12",
+    "surface": "#111827",
+    "fg": "#F8FAFC",
+    "accent": "#00FF87",
+    "accent_secondary": "#FF2E63",
+    "muted": "#94A3B8"
+  },
+  "type_scale_px": {
+    "hook": 96,
+    "headline": 72,
+    "support": 38,
+    "caption": 28
+  },
+  "safe_margins_px": {
+    "left": 72,
+    "right": 72,
+    "top": 120,
+    "bottom": 160
+  },
+  "motion": {
+    "eases": ["cubic-bezier(0.16, 1, 0.3, 1)", "cubic-bezier(0.22, 1, 0.36, 1)"],
+    "durations_ms": {
+      "enter": 450,
+      "exit": 280,
+      "hold_min": 800
+    }
+  },
+  "approved_by": "user",
+  "approved_at": "2026-12-28T23:00:00Z",
+  "style_frame_files": []
+}

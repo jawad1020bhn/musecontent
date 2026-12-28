@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "s1_hook",
+    "shot_type": "kinetic-type",
+    "visual_subject": "High-contrast neon-green & crimson broadcast title slam: TITLE RACE WIDE OPEN",
+    "motion_verb": "slam-in with spring overshoot",
+    "text_budget_words": 6,
+    "asset_ref": "code-motion",
+    "recipe_or_template": "hook-slam"
+  },
+  {
+    "scene": "s2_table",
+    "shot_type": "data-table",
+    "visual_subject": "Top 5 Premier League standings bars (Arsenal 38, City 34, Brighton 33, Liverpool 30, Villa 28)",
+    "motion_verb": "staggered bar growth with counter",
+    "text_budget_words": 10,
+    "asset_ref": "sources.json",
+    "recipe_or_template": "chart-bars"
+  },
+  {
+    "scene": "s3_results",
+    "shot_type": "diagram-steps",
+    "visual_subject": "Three headline Boxing Day results cards sliding in sequence",
+    "motion_verb": "slide-stack with accent highlight",
+    "text_budget_words": 14,
+    "asset_ref": "sources.json",
+    "recipe_or_template": "scoreboard-stack"
+  },
+  {
+    "scene": "s4_brighton",
+    "shot_type": "chart-counter",
+    "visual_subject": "Brighton +25 GD radial counter surge with 4-0 Fulham badge",
+    "motion_verb": "radial arc sweep + pulse",
+    "text_budget_words": 7,
+    "asset_ref": "sources.json",
+    "recipe_or_template": "data-reveal"
+  },
+  {
+    "scene": "s5_manutd",
+    "shot_type": "map",
+    "visual_subject": "Relegation zone ladder jump: Man Utd 20th -> 17th after 2-0 Forest win",
+    "motion_verb": "vertical climb arrow + rank flip",
+    "text_budget_words": 9,
+    "asset_ref": "sources.json",
+    "recipe_or_template": "rank-climb"
+  },
+  {
+    "scene": "s6_verdict",
+    "shot_type": "end-card",
+    "visual_subject": "4-point gap callout: Who lifts the trophy in May?",
+    "motion_verb": "zoom-settle + subtle glow breath",
+    "text_budget_words": 8,
+    "asset_ref": "code-motion",
+    "recipe_or_template": "cta-outro"
+  }
+]
