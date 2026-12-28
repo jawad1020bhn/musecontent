@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 144,
+  "mode": "glow",
+  "audio": "forbidden",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 0.15,
+      "amplitude": 1,
+      "role": "hook slam"
+    },
+    {
+      "time": 2.25,
+      "amplitude": 0.9,
+      "role": "whip"
+    },
+    {
+      "time": 2.3,
+      "amplitude": 0.5,
+      "role": "statement"
+    },
+    {
+      "time": 3.45,
+      "amplitude": 0.8,
+      "role": "iris"
+    },
+    {
+      "time": 3.85,
+      "amplitude": 0.6,
+      "role": "end card"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 144,
+      "intent": "Show editing, not only animation: three scenes joined by motivated transitions, ending on an action",
+      "action": "A huge condensed word slams in on a spring and boils; the camera whips a whole frame with a 300° shutter and the statement arrives inside the blur; its lines rise from masks and an accent rule sweeps under them; an iris grows from the rule into the end card, where the closing word gains weight and a link types in; a scene counter and a progress bar keep counting",
+      "text": "PL MW17 Hook",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel"
+}

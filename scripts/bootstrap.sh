@@ -7,17 +7,24 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
+# v3 root-resolution assertion
+if [ ! -f "$REPO_ROOT/AGENTS.md" ] || [ ! -f "$REPO_ROOT/harness-manifest.yaml" ]; then
+  echo "BOOTSTRAP FAILED: invalid REPO_ROOT=$REPO_ROOT (missing AGENTS.md or harness-manifest.yaml)" >&2
+  exit 1
+fi
+
 MOTIONSMITH_COMMIT="831b461b2cd0c083a0c421d4a2b98f713857114d"
 SKILLS_DIR="$REPO_ROOT/.agents/skills"
-mkdir -p "$SKILLS_DIR"
+mkdir -p "$SKILLS_DIR" "$REPO_ROOT/inputs" "$REPO_ROOT/outputs" "$REPO_ROOT/temp" "$REPO_ROOT/archive"
 
 echo "=== [1/4] Runtime: FFmpeg ==="
 if ! command -v ffmpeg >/dev/null 2>&1; then
   pip install --user --break-system-packages imageio-ffmpeg >/dev/null
   FF="$(python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')"
-  sudo cp "$FF" /usr/local/bin/ffmpeg && sudo chmod +x /usr/local/bin/ffmpeg
+  echo "FFMPEG_BIN=$FF (no sudo copy; use this path or add to local session)"
+else
+  ffmpeg -version | head -1
 fi
-ffmpeg -version | head -1
 
 echo "=== [2/4] Runtime: Headless Chromium (@sparticuz/chromium) ==="
 if [ ! -x /tmp/chromium ] || [ ! -f /tmp/al2023/lib/libnspr4.so ]; then

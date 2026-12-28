@@ -1,0 +1,10 @@
+{
+  "title": "TOP 5 STANDINGS",
+  "items": [
+    { "rank": 5, "label": "Aston Villa", "note": "28 pts — 13 unbeaten" },
+    { "rank": 4, "label": "Liverpool", "note": "30 pts — 1-1 at Hull" },
+    { "rank": 3, "label": "Brighton", "note": "33 pts — +25 GD best" },
+    { "rank": 2, "label": "Man City", "note": "34 pts — 2-1 at Newcastle" },
+    { "rank": 1, "label": "Arsenal", "note": "38 pts — 4-pt lead" }
+  ]
+}

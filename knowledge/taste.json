@@ -1,0 +1,21 @@
+{
+  "approved_palettes": [],
+  "banned_moves": [
+    "title-card frame-1 opener",
+    "chapter text opener",
+    "repeated glowing-dial shot type",
+    "uniform 5.0s scene durations",
+    "placeholder subtitle text",
+    "synthesized soundtrack",
+    "manual self-scored critic report"
+  ],
+  "tempo_range_s": [1.5, 3.0],
+  "caption_style": {
+    "safe_margin_left_px": 64,
+    "safe_margin_right_px": 64,
+    "arabic_mode": "whole-word-or-line-only"
+  },
+  "liked": [],
+  "rejected": [],
+  "updated_at": "2026-12-28T00:00:00Z"
+}

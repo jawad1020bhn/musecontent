@@ -1,0 +1,14 @@
+{
+  "title": "PL Top 5 Points (MW17)",
+  "unit": " pts",
+  "decimals": 0,
+  "source": "Source: EPLNews / AfricaSoccer (Dec 28, 2026)",
+  "highlight": "Arsenal",
+  "bars": [
+    { "label": "Villa", "value": 28 },
+    { "label": "Liverpool", "value": 30 },
+    { "label": "Brighton", "value": 33 },
+    { "label": "Man City", "value": 34 },
+    { "label": "Arsenal", "value": 38 }
+  ]
+}

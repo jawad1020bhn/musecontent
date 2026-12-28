@@ -1,0 +1,11 @@
+{
+  "scenes": [
+    { "scene": "s1_hook", "t0": 0.0, "t1": 2.0, "job": "hook" },
+    { "scene": "s2_table", "t0": 2.0, "t1": 4.8, "job": "build" },
+    { "scene": "s3_results", "t0": 4.8, "t1": 7.4, "job": "build" },
+    { "scene": "s4_brighton", "t0": 7.4, "t1": 9.8, "job": "peak" },
+    { "scene": "s5_manutd", "t0": 9.8, "t1": 12.6, "job": "twist" },
+    { "scene": "s6_verdict", "t0": 12.6, "t1": 15.0, "job": "cta" }
+  ],
+  "total_s": 15.0
+}
