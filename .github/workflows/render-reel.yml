@@ -1,0 +1,41 @@
+name: Render Shorts Video (Chromium Gate)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_dir:
+        description: "Path to video folder (e.g. videos/2026/2026-12-28_ww3-possibility-reel_001)"
+        required: true
+        default: "videos/2026/2026-12-28_ww3-possibility-reel_001"
+
+jobs:
+  check-and-render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg & Chromium via Playwright
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg chromium-browser || sudo apt-get install -y ffmpeg
+          npx --yes playwright install chromium --with-deps
+
+      - name: Verify pre-render mechanical gates
+        run: python3 scripts/check_gates.py "${{ inputs.video_dir }}" --stage pre-render
+
+      - name: Upload video folder artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harness-gate-output
+          path: |
+            ${{ inputs.video_dir }}/08-qa/
+            ${{ inputs.video_dir }}/09-publish/
