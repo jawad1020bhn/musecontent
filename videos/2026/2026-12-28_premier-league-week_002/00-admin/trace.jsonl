@@ -1,0 +1,9 @@
+{"step":"bootstrap","stage":"init","tool":"scripts/bootstrap.sh","status":"fired","output_file":"install-log.md","evidence_file":"temp/capability-report.json","exit_code":0}
+{"step":"research","stage":"research","tool":"web_search","status":"fired","output_file":"00-admin/sources.json","evidence_file":"00-admin/sources.json","exit_code":0}
+{"step":"audio-seed","stage":"assets","tool":"api.openverse.org/pixabay/coverr/pexels/epidemic","status":"blocked","output_file":"library/ledger.json","evidence_file":"library/ledger.json","exit_code":1,"reason":"SSL_ERROR_SYSCALL egress block + no API keys in env; zero synthesized audio"}
+{"step":"build-render","stage":"full-render","tool":"motionsmith","status":"fired","output_file":"07-renders/final/premier-league-mw17_motionsmith_15s_v001.mp4","evidence_file":"08-qa/contact-sheet.png","exit_code":0}
+{"step":"critic-g5","stage":"critic","tool":"motionmaxxing","status":"fired","output_file":"08-qa/motionmaxxing-raw.txt","evidence_file":"08-qa/motionmaxxing-raw.txt","exit_code":0}
+{"step":"host-assembly","stage":"host-assembly","tool":"hyperframes","status":"not_required","reason":"Pure MotionSmith 6-scene reel with no long-footage hosting required"}
+{"step":"captions","stage":"captions","tool":"remotion-skills","status":"not_required","reason":"No spoken voice track; sidecar captions.srt generated directly"}
+{"step":"animation-ref","stage":"build","tool":"gsap-core","status":"not_required","reason":"MotionSmith uses its native kit/motion-math.js and kit/timeline.js"}
+{"step":"plumbing","stage":"package","tool":"ffmpeg-skill","status":"fired","output_file":"09-publish/final.mp4","evidence_file":"08-qa/contact-sheet.png","exit_code":0}

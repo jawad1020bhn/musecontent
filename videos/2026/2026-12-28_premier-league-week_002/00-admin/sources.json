@@ -1,65 +1,63 @@
 [
   {
+    "id": "pl-mw17-schedule",
+    "claim": "Matchweek 17 festive round features 7 matches on Boxing Day (Sat 26 Dec 2026) and 3 on Sun 27 Dec 2026",
+    "value": "10",
+    "source_name": "Premier League (Official) & BBC Sport",
+    "source_url": "https://www.premierleague.com/en/news/4713230",
+    "bbc_url": "https://www.bbc.com/sport/football/articles/cp30ggvqj0do",
+    "accessed": "2026-12-28",
+    "verification_tier": "official",
+    "verified_by": "web_search"
+  },
+  {
+    "id": "pl-manutd-bottom-entry",
+    "claim": "Manchester United entered the festive fixtures bottom of the table for the first time in 90 years",
+    "value": "20th",
+    "source_name": "BBC Sport (Official)",
+    "source_url": "https://www.bbc.com/sport/football/articles/cp30ggvqj0do",
+    "accessed": "2026-12-28",
+    "verification_tier": "official",
+    "verified_by": "web_search"
+  },
+  {
     "id": "pl-arsenal-pts",
     "claim": "Arsenal lead the Premier League with 38 points after drawing 1-1 at Crystal Palace",
     "value": "38",
-    "source_name": "AfricaSoccer / EPLNews / The Guardian",
-    "source_url": "https://africasoccer.com/premier-league-arsenal-held-as-manchester-city-close-the-gap-at-the-top/",
+    "source_name": "AfricaSoccer / EPLNews / The Guardian (matchday live)",
+    "source_url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
     "accessed": "2026-12-28",
+    "verification_tier": "broadsheet-verified",
     "verified_by": "web_search"
   },
   {
     "id": "pl-city-pts",
     "claim": "Manchester City beat Newcastle 2-1 to move to 34 points (4 behind Arsenal)",
     "value": "34",
-    "source_name": "AfricaSoccer / Rediff Sports",
-    "source_url": "https://www.rediff.com/sports/report/epl-premier-league-boxing-day-manchester-city-win-brighton-rise-liverpool-held/20261227.htm",
+    "source_name": "Rediff Sports / The Guardian",
+    "source_url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
     "accessed": "2026-12-28",
-    "verified_by": "web_search"
-  },
-  {
-    "id": "pl-brighton-pts",
-    "claim": "Brighton beat Fulham 4-0 to reach 33 points with a league-best +25 goal difference",
-    "value": "33",
-    "source_name": "EPLNews / The Guardian",
-    "source_url": "https://eplnews.com/premier-league-table/",
-    "accessed": "2026-12-28",
+    "verification_tier": "broadsheet-verified",
     "verified_by": "web_search"
   },
   {
     "id": "pl-brighton-gd",
-    "claim": "Brighton hold the league-best goal difference of +25 (36 goals for, 11 against)",
+    "claim": "Brighton beat Fulham 4-0 to reach 33 points with a league-best +25 goal difference",
     "value": "+25",
-    "source_name": "EPLNews",
-    "source_url": "https://eplnews.com/premier-league-table/",
+    "source_name": "The Guardian / EPLNews",
+    "source_url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
     "accessed": "2026-12-28",
-    "verified_by": "web_search"
-  },
-  {
-    "id": "pl-liverpool-pts",
-    "claim": "Liverpool sit 4th on 30 points after drawing 1-1 at Hull City",
-    "value": "30",
-    "source_name": "EPLNews",
-    "source_url": "https://eplnews.com/premier-league-table/",
-    "accessed": "2026-12-28",
+    "verification_tier": "broadsheet-verified",
     "verified_by": "web_search"
   },
   {
     "id": "pl-villa-unbeaten",
     "claim": "Aston Villa beat Leeds 2-0 for 5th (28 pts) and 13 league games unbeaten",
     "value": "13",
-    "source_name": "AfricaSoccer / Fish4News",
+    "source_name": "Fish4News / AfricaSoccer",
     "source_url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/",
     "accessed": "2026-12-28",
-    "verified_by": "web_search"
-  },
-  {
-    "id": "pl-manutd-escape",
-    "claim": "Manchester United beat Nottingham Forest 2-0 to climb from 20th to 17th (14 pts)",
-    "value": "17th",
-    "source_name": "AfricaSoccer",
-    "source_url": "https://africasoccer.com/premier-league-arsenal-held-as-manchester-city-close-the-gap-at-the-top/",
-    "accessed": "2026-12-28",
+    "verification_tier": "secondary-flagged",
     "verified_by": "web_search"
   }
 ]

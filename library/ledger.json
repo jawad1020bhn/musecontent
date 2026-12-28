@@ -1,0 +1,38 @@
+{
+  "schema": "v3",
+  "updated": "2026-12-28T23:30:00Z",
+  "audio_routes_attempted": [
+    {
+      "route": "api.openverse.org",
+      "url": "https://api.openverse.org/v1/audio/?q=sports&page_size=2",
+      "result": "BLOCKED",
+      "error": "curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.openverse.org:443"
+    },
+    {
+      "route": "pixabay.com",
+      "url": "https://pixabay.com/api/",
+      "result": "BLOCKED",
+      "error": "curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to pixabay.com:443"
+    },
+    {
+      "route": "api.coverr.co",
+      "url": "https://api.coverr.co/",
+      "result": "BLOCKED",
+      "error": "curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.coverr.co:443"
+    },
+    {
+      "route": "api.pexels.com",
+      "url": "https://api.pexels.com/",
+      "result": "BLOCKED",
+      "error": "curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.pexels.com:443"
+    },
+    {
+      "route": "epidemic_sound_api",
+      "env_key": "EPIDEMIC_SOUND_API_KEY",
+      "result": "BLOCKED",
+      "error": "No audio API keys present in environment (checked EPIDEMIC, PEXELS, COVERR, PIXABAY)"
+    }
+  ],
+  "synthesized_audio_used": false,
+  "assets": []
+}
