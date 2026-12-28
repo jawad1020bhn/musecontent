@@ -1,0 +1,15 @@
+{
+  "source": "Stockholm International Peace Research Institute (SIPRI)",
+  "url": "https://www.sipri.org/media/press-release/2024/global-military-spending-surges-amid-war-rising-tensions-and-insecurity",
+  "licence": "Factual public data — attribution required",
+  "year": 2023,
+  "total_usd_billions": 2443,
+  "real_change_pct": 6.8,
+  "top_spenders_usd_billions": [
+    { "country": "USA", "amount": 916 },
+    { "country": "China", "amount": 296 },
+    { "country": "Russia", "amount": 109 },
+    { "country": "India", "amount": 83.6 },
+    { "country": "Ukraine", "amount": 64.8 }
+  ]
+}

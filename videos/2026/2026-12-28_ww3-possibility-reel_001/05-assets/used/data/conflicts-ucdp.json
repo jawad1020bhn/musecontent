@@ -1,0 +1,12 @@
+{
+  "source": "Uppsala Conflict Data Program (UCDP), Uppsala University",
+  "url": "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
+  "licence": "Factual public data — attribution required",
+  "series_state_based_conflicts": [
+    { "year": 2020, "conflicts": 56 },
+    { "year": 2022, "conflicts": 56 },
+    { "year": 2023, "conflicts": 59, "note": "Highest since 1946 at time of release" },
+    { "year": 2024, "conflicts": 61 },
+    { "year": 2025, "conflicts": 65, "note": "Record high since 1946; 8 interstate conflicts" }
+  ]
+}

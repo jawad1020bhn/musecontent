@@ -1,0 +1,10 @@
+{
+  "source": "SIPRI Fact Sheet — Trends in World Military Expenditure, 2023",
+  "url": "https://www.sipri.org/publications/2024/sipri-fact-sheets/trends-world-military-expenditure-2023",
+  "licence": "Factual public data — attribution required",
+  "regions": [
+    { "id": "eastern-europe", "label": "Eastern Europe", "x": 58, "y": 32 },
+    { "id": "middle-east", "label": "Middle East", "x": 62, "y": 46 },
+    { "id": "indo-pacific", "label": "Indo-Pacific", "x": 80, "y": 44 }
+  ]
+}
