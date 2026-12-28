@@ -1,0 +1,55 @@
+# Shorts Video Harness — .gitignore
+
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Personal taste profiles (NEVER commit)
+profiles/personal/
+
+# Scratch, caches, and archives
+temp/*
+!temp/.gitkeep
+archive/*
+!archive/.gitkeep
+
+# Vendored third-party catalogues (read-only)
+vendor/
+
+# Large media & generated outputs (folder structure, not git, is the archive)
+inputs/**/*
+!inputs/**/.gitkeep
+!inputs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+library/broll-own/*
+library/stock/*
+library/music/*
+library/sfx/*
+!library/**/.gitkeep
+videos/*/*/*/01-inputs/
+videos/*/*/*/05-assets/used/
+videos/*/*/*/05-assets/generated/
+videos/*/*/*/07-renders/drafts/
+videos/*/*/*/07-renders/previews/
+videos/*/*/*/07-renders/frames/
+videos/*/*/*/07-renders/final/
+videos/*/*/*/09-publish/*.mp4
+
+# Legacy empty dirs from initial setup
+inbox/*
+output/*
+runs/*
+
+# Node / Python / OS
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
