@@ -13,8 +13,8 @@
   const M = window.MotionMath, {SANS} = window.Stage.FONTS;
   const INK = '#eef3f8', MUTED = '#9db0c6', ACCENT = '#2ee6c5', BG = '#0c1424';
   const TITLE = "65 ACTIVE CONFLICTS";                       // the label under the number
-  const VALUE = 73, MAX = 100, SUFFIX = '%';   // whole numbers; the gauge fills VALUE / MAX of the circle
-  const SOURCE = 'Source: your data, month year';
+  const VALUE = 65, MAX = 100, SUFFIX = '';   // UCDP 2025 state-based conflicts (record since 1946)
+  const SOURCE = 'Source: UCDP, Uppsala University (2025/2026)';
   const TICKS = 60;
   let digits = 1, cell = 100, digitFont = '', suffixFont = '', label = [], labelFont = '', labelSize = 70, sourceFont = '', sourceSize = 50;
   let CX = 540, CY = 800, R = 300, numberWidth = 0, suffixWidth = 0, cellH = 200, START = .3, LAND = 1.9;

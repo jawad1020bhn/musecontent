@@ -152,6 +152,18 @@ def check_assets(video_dir: Path, errors: list[str]) -> None:
         fail(errors, "00-admin/ledger.json has no asset entries")
 
 
+def check_placeholders(video_dir: Path, errors: list[str]) -> None:
+    banned = ("a subtitle that adds one idea", "Source: your data, month year", "lorem ipsum")
+    ms_dir = video_dir / "06-code" / "motionsmith"
+    if not ms_dir.is_dir():
+        return
+    for p in ms_dir.rglob("piece.js"):
+        txt = p.read_text(encoding="utf-8", errors="ignore")
+        for b in banned:
+            if b.lower() in txt.lower():
+                fail(errors, f"Placeholder text '{b}' found in {p.relative_to(video_dir)}")
+
+
 def check_publish(video_dir: Path, errors: list[str]) -> None:
     manifest_path = video_dir / "06-code" / "render-manifest.json"
     if not manifest_path.is_file():
@@ -205,6 +217,7 @@ def main() -> int:
     check_research(args.video_dir, errors)
     check_design_and_approval(args.video_dir, errors)
     check_assets(args.video_dir, errors)
+    check_placeholders(args.video_dir, errors)
 
     if args.stage == "publish":
         check_publish(args.video_dir, errors)

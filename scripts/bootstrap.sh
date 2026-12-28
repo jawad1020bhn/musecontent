@@ -26,6 +26,7 @@ if [ ! -x /tmp/chromium ] || [ ! -f /tmp/al2023/lib/libnspr4.so ]; then
     cd /tmp/chromium-bin
     [ -f package.json ] || npm init -y >/dev/null 2>&1
     npm install --no-audit --no-fund @sparticuz/chromium puppeteer-core >/dev/null
+    PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund playwright >/dev/null
     node -e "
       import('@sparticuz/chromium').then(async m => {
         const fs = await import('fs');

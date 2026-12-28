@@ -5,7 +5,7 @@ set -euo pipefail
 # and concatenates them with the 30s non-vocal stereo score & SFX.
 # Run on a local machine or GitHub Actions runner after: bash scripts/bootstrap.sh
 
-REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd)"
+REPO_ROOT="$(git -C "$(dirname "${BASH_SOURCE[0]}")" rev-parse --show-toplevel)"
 cd "$REPO_ROOT"
 
 BASE="videos/2026/2026-12-28_ww3-possibility-reel_001/06-code/motionsmith/ww3-v005-30s"
