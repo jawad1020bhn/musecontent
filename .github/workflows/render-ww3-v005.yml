@@ -1,0 +1,72 @@
+# Place at .github/workflows/render-ww3-v005.yml in jawad1020bhn/musecontent
+# PR #10 is already merged on main.
+
+name: Render WW3 v005 (MotionSmith 30s)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch or commit to render"
+        required: false
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg chromium-browser || sudo apt-get install -y ffmpeg chromium
+          ffmpeg -version | head -1
+          (chromium-browser --version || chromium --version || google-chrome --version) || true
+          nproc; free -h | head -2
+
+      - name: Bootstrap harness (pinned skills + capability probe)
+        run: bash scripts/bootstrap.sh
+
+      - name: Pre-render gates (must pass, no bypass)
+        run: python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage pre-render
+
+      - name: Render all 6 MotionSmith scenes + mux score
+        run: bash videos/2026/2026-12-28_ww3-possibility-reel_001/06-code/motionsmith/ww3-v005-30s/render_all.sh
+
+      - name: Post-render gates + QA evidence
+        if: always()
+        run: |
+          python3 scripts/check_gates.py videos/2026/2026-12-28_ww3-possibility-reel_001 --stage publish || true
+          find videos/2026/2026-12-28_ww3-possibility-reel_001 -name "*.mp4" -exec ls -lh {} \;
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 \
+            videos/2026/2026-12-28_ww3-possibility-reel_001/07-renders/final/ww3-possibility-reel_motionsmith_30s_v005.mp4 || true
+
+      - name: Upload rendered video + QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ww3-v005-render
+          retention-days: 14
+          path: |
+            videos/2026/2026-12-28_ww3-possibility-reel_001/07-renders/final/*.mp4
+            videos/2026/2026-12-28_ww3-possibility-reel_001/08-qa/**
+            videos/2026/2026-12-28_ww3-possibility-reel_001/06-code/render-manifest.json
+          if-no-files-found: warn
