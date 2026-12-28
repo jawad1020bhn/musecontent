@@ -15,7 +15,7 @@
   const PAPER = '#f2f0eb', INK = '#111111', ACCENT = '#ff5a1f', GRID = 'rgba(17,17,17,.08)';
   const TITLE = "HOW CLOSE TO WW3?";
   const EYEBROW = 'CHAPTER 01';
-  const SUBTITLE = 'a subtitle that adds one idea';   // '' for none
+  const SUBTITLE = 'Verified data: UCDP • SIPRI • Bulletin';   // '' for none
   const COLUMNS = 6;
   let lines = [], titleFont = '', size = 100, eyebrowFont = '', eyebrowSize = 50, subFont = '', subSize = 60;
   let X0 = 80, Y = {}, RULE = 600, eyebrowWidth = 0, colW = 100, HOLD = [1.2, 3.3], tl;
