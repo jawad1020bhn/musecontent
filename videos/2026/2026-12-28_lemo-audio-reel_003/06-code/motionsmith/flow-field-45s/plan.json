@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_frames": 1096,
+  "mode": "editorial",
+  "audio": "required",
+  "safe_area": {
+    "x": 80,
+    "y": 220,
+    "width": 850,
+    "height": 1220
+  },
+  "hits": [
+    {
+      "time": 1.2,
+      "amplitude": 0.5,
+      "role": "emphasis: demo"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "piece",
+      "start_frame": 0,
+      "end_frame": 1096,
+      "intent": "Turn a voice clip into something people watch with the sound off and listen to with it on",
+      "action": "A waveform scrolls with the voice's level; a live dot pulses with it; the phrase being said fills the middle, said words in full colour, coming words dim, the stressed one in red; a progress line runs along the bottom",
+      "text": "Flow-Field Audio Study",
+      "transition": {
+        "kind": "end",
+        "carrier": ""
+      }
+    }
+  ],
+  "format": "reel",
+  "voice": {
+    "words": "voice.json"
+  }
+}

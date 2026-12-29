@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-28_lemo-audio-reel_003",
+  "title": "Flow-Field Study — Audio-Reactive 1.wav (No Talking)",
+  "status": "active",
+  "director": "motionsmith-webgl-software",
+  "workflow": "lemo-opuscar-flow-field-audiogram",
+  "style_ref": "vendor/lemo-opuscar/styles/flow-field (Lemo-Opuscar #75, gitignored read-only catalogue)",
+  "created": "2026-12-28",
+  "rebuilt": "2026-12-29",
+  "input_audio": "inputs/1.wav (tracked on main; 45.65s, 24000 Hz, mono 16-bit PCM, user-provided)",
+  "audio_provenance": "user-provided only; no TTS, no synthesized soundtrack (v3 hard rule)",
+  "duration_s": 45.65,
+  "fps": 24,
+  "size": [1080, 1920],
+  "approved_version": "v001-preview-5s",
+  "note": "Workspace was reset when the new branch started; project rebuilt identically from inputs/1.wav — envelope peaks verified byte-identical (0.0/2.0/9.0/10.5/23.0s)."
+}

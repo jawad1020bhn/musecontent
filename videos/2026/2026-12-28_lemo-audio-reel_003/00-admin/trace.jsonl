@@ -1,0 +1,8 @@
+{"ts": "2026-12-29T00:07Z", "tool": "bash", "action": "scripts/bootstrap.sh", "result": "PASSED — motionsmith 1.11.0, motionmaxxing, hyperframes, gsap-core, chromium 158.0.8127.0"}
+{"ts": "2026-12-29T00:08Z", "tool": "bash", "action": "pip install static-ffmpeg + clone vendor/lemo-opuscar (depth 1)", "result": "ok"}
+{"ts": "2026-12-29T00:08Z", "tool": "bash+python stdlib", "action": "RMS envelope of inputs/1.wav (wave/struct/math)", "result": "45.65s, peaks 0.0/2.0/9.0/10.5/23.0s — byte-identical to 2026-12-28 run", "evidence": "02-research/audio-envelope.json"}
+{"ts": "2026-12-29T00:11Z", "tool": "new_piece.py", "action": "audiogram reel 45.65s 24fps required-audio", "result": "created 06-code/motionsmith/flow-field-45s"}
+{"ts": "2026-12-29T00:11Z", "tool": "edit", "action": "piece.js flow-field palette (#e8dec8/#dfd2b5/#1e1b16/#c93b2b), BARS=48, title, caption text", "result": "applied"}
+{"ts": "2026-12-29T00:11Z", "tool": "python stdlib", "action": "voice.json real measured envelope 1096 frames @24fps + plan.json voice.words", "result": "written; validate_plan.py: no errors"}
+{"ts": "2026-12-29T00:12Z", "tool": "render_stream.mjs", "action": "preview 0-5s, software WebGL, MOTION_MAX_SAMPLES=2, CHROME=/tmp/chromium", "result": "completed 120 frames, 0 page errors", "evidence": "07-renders/drafts/preview-silent.render-report.json"}
+{"ts": "2026-12-29T00:12Z", "tool": "ffmpeg (static-ffmpeg 3.0)", "action": "mux preview + inputs/1.wav → aac 48kHz stereo, faststart", "result": "07-renders/previews/flow-field_preview_5s.mp4 (299KB)"}
