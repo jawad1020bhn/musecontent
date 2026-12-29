@@ -8,5 +8,15 @@
     "created": "2026-12-28",
     "approved_version": "v001",
     "published": []
+  },
+  {
+    "id": "2026-12-28_lemo-audio-reel_003",
+    "title": "Flow-Field Study \u2014 Audio-Reactive 1.wav (No Talking)",
+    "status": "active",
+    "director": "motionsmith-webgl-software",
+    "workflow": "lemo-opuscar-flow-field-audiogram",
+    "created": "2026-12-28",
+    "approved_version": "v001-preview-5s",
+    "published": []
   }
 ]
